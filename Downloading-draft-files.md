@@ -3,10 +3,10 @@ Drafts in Figma are files that are not associated with a project. However, draft
 To find the drafts project ID:
 
 1. Open Figma in your browser
-2. Open Developer tools
+2. Open **Developer tools**
 3. Navigate to the **Network** tab
 4. In Figma, navigate to the drafts page
-5. In the Network tab, filter the results to `/api/folders`
+5. In the **Network** tab, filter the results to `/api/folders`
 6. Look for the request for `paginated_files`
 7. Grab the full request URL
 
