@@ -6,7 +6,7 @@ To find the drafts project ID:
 2. Open **Developer tools**
 3. Navigate to the **Network** tab
 4. In Figma, navigate to the drafts page
-5. In the **Network** tab, filter the results to `/api/folders`
+5. In the **Network** tab, filter the results to `paginated_files`
 6. Look for the request for `paginated_files`
 7. Grab the full request URL
 
