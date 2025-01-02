@@ -50,7 +50,13 @@ Keep this access token somewhere safe because we'll need it later.
 2. Run the following command to download figma-export to your home folder:
 
 ```sh
-cd ~; git clone https://github.com/alexchantastic/figma-export.git
+git clone https://github.com/alexchantastic/figma-export.git
+```
+
+3. Run the following command to install figma-export's dependencies:
+
+```sh
+npm install
 ```
 
 ## Configure figma-export
@@ -59,7 +65,7 @@ cd ~; git clone https://github.com/alexchantastic/figma-export.git
 2. Run the following command to navigate to where figma-export was downloaded in the prior section:
 
 ```sh
-cd ~/figma-export
+cd figma-export
 ```
 
 3. Run the following command to create a `.env` file and edit it with **TextEdit.app**:
@@ -97,3 +103,51 @@ WAIT_TIMEOUT=10000
 ```
 
 11. Save your `.env` file
+
+## Determine the Figma files to download
+
+figma-export supports gathering Figma files by team(s) or by project(s).
+
+### By team
+
+To find your Figma team ID, navigate to your [Figma home](https://www.figma.com/files/), right click your team in the left sidebar, and then click Copy link. The last segment of the URL that you copied will contain your team ID: `https://www.figma.com/files/team/1234567890`.
+
+1. Open **Terminal.app**
+2. Run the following command to generate a `files.json` file of the Figma files to download (replace `YOUR_TEAM_ID` with your team's ID):
+
+```sh
+npm run get-team-files YOUR_TEAM_ID
+```
+
+> [!TIP]
+> If you would like to download from multiple teams, you can use a space separated list of team IDs (e.g., `npm run get-team-files 1234 5678 9012`).
+
+### By project
+
+To find a project ID, navigate to your team's home, right click the project, and then click Copy link. The last segment of the URL that you copied will contain the project ID: `https://www.figma.com/files/project/1234567890`.
+
+1. Open **Terminal.app**
+2. Run the following command to generate a `files.json` file of the Figma files to download (replace `YOUR_PROJECTID` with your project's ID):
+
+```sh
+npm run get-project-files YOUR_PROJECT_ID
+```
+
+> [!TIP]
+> If you would like to download from multiple projects, you can use a space separated list of project IDs (e.g., `npm run get-project-files 1234 5678 9012`).
+
+## Start downloads
+
+1. Open **Terminal.app**
+2. Run the following command to start downloading the Figma files listed in `files.json`:
+
+```sh
+npm run start
+```
+
+> [!IMPORTANT]
+> Downloads may take a while depending on how large your files are, how many files are being downloaded, and your internet connection speed.
+
+The status of the downloads will be shown in **Terminal.app**. Your Figma files will be download to the folder path that you specified in the `.env` file.
+
+If you run into an issue, please refer to the [known issues](https://github.com/alexchantastic/figma-export?tab=readme-ov-file#known-issues) before opening a GitHub issue.
