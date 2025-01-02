@@ -40,7 +40,7 @@ xcode-select --install
 
 ### Generate a Figma access token
 
-Go to [https://www.figma.com/developers/api#access-tokens](https://www.figma.com/developers/api#access-tokens) and follow the instructions on how to generate an access token for your Figma account.
+Go to [https://www.figma.com/developers/api#access-tokens](https://www.figma.com/developers/api#access-tokens) and follow the instructions on how to generate an access token for your Figma account. Your access token must have access to the **file contents** scope.
 
 Keep this access token somewhere safe because we'll need it later.
 
@@ -135,6 +135,9 @@ npm run get-project-files YOUR_PROJECT_ID
 
 > [!TIP]
 > If you would like to download from multiple projects, you can use a space separated list of project IDs (e.g., `npm run get-project-files 1234 5678 9012`).
+
+> [!INFO]
+> If you are looking to download your drafts, please refer to this [wiki page](https://github.com/alexchantastic/figma-export/wiki/Downloading-draft-files).
 
 ## Start downloads
 
