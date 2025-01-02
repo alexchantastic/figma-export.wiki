@@ -124,7 +124,7 @@ npm run get-team-files YOUR_TEAM_ID
 
 ### By project
 
-To find a project ID, navigate to your team's home, right click the project, and then click Copy link. The last segment of the URL that you copied will contain the project ID: `https://www.figma.com/files/project/1234567890`.
+To find a project ID, navigate to your team's home, right click the project, and then click Copy link. The last segment of the URL that you copied will contain the project ID: `https://www.figma.com/files/project/1234567890`:
 
 1. Open **Terminal.app**
 2. Run the following command to generate a `files.json` file of the Figma files to download (replace `YOUR_PROJECTID` with your project's ID):
@@ -136,7 +136,8 @@ npm run get-project-files YOUR_PROJECT_ID
 > [!TIP]
 > If you would like to download from multiple projects, you can use a space separated list of project IDs (e.g., `npm run get-project-files 1234 5678 9012`).
 
-> [!INFO]
+
+> [!NOTE]
 > If you are looking to download your drafts, please refer to this [wiki page](https://github.com/alexchantastic/figma-export/wiki/Downloading-draft-files).
 
 ## Start downloads
