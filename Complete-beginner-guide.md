@@ -1,4 +1,4 @@
-I've gotten quite a few requests to write a complete beginner guide on how to use figma-export. In this guide, I'll walk through how to set up all the prerequisites and how to configure and use figma-export itself.
+This guide will walk you through how to set up all the prerequisites and how to configure and use figma-export itself.
 
 > [!NOTE]
 > This iteration of the guide will focus on macOS, but I plan on writing a Windows specific guide as well.
