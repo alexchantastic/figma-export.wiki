@@ -53,7 +53,13 @@ Keep this access token somewhere safe because we'll need it later.
 git clone https://github.com/alexchantastic/figma-export.git
 ```
 
-3. Run the following command to install figma-export's dependencies:
+3. Run the following command to navigate to where figma-export was downloaded in the prior step:
+
+```sh
+cd figma-export
+```
+
+4. Run the following command to install figma-export's dependencies:
 
 ```sh
 npm install
@@ -62,20 +68,14 @@ npm install
 ## Configure figma-export
 
 1. Open **Terminal.app**
-2. Run the following command to navigate to where figma-export was downloaded in the prior section:
-
-```sh
-cd figma-export
-```
-
-3. Run the following command to create a `.env` file and edit it with **TextEdit.app**:
+2. Run the following command to create a `.env` file and edit it with **TextEdit.app**:
 
 ```sh
 touch .env; open -e .env
 ```
 
-4. **TextEdit.app** should launch with `.env` ready to edit
-5. Paste the following into the `.env` file:
+3. **TextEdit.app** should launch with `.env` ready to edit
+4. Paste the following into the `.env` file:
 
 ```
 FIGMA_EMAIL="YOUR_FIGMA_EMAIL"
@@ -86,7 +86,7 @@ WAIT_TIMEOUT=10000
 ```
 
 > [!NOTE]
-> If you are using SSO to log into Figma, please reference the wiki guide on [how to switch to a manual password](https://github.com/alexchantastic/figma-export/wiki/Manually-setting-a-Figma-password). If you are stuck on SSO for whatever reason, you will need to use the `FIGMA_AUTH_COOKIE` method which will not be covered in this guide.
+> If you are using SSO to log into Figma and thus do not have a password, please reference the wiki guide on [how to set a password](https://github.com/alexchantastic/figma-export/wiki/Manually-setting-a-Figma-password). If you are stuck on SSO for whatever reason, you will need to use the `FIGMA_AUTH_COOKIE` method which will not be covered in this guide.
 
 6. Replace `YOUR_FIGMA_EMAIL` with the email you use to log into Figma
 7. Replace `YOUR_FIGMA_PASSWORD` with the password you use to log into Figma
@@ -107,6 +107,9 @@ WAIT_TIMEOUT=10000
 ## Determine the Figma files to download
 
 figma-export supports gathering Figma files by team(s) or by project(s).
+
+> [!NOTE]
+> If you are looking to download your drafts, please refer to this [wiki page](https://github.com/alexchantastic/figma-export/wiki/Downloading-draft-files).
 
 ### By team
 
@@ -135,10 +138,6 @@ npm run get-project-files YOUR_PROJECT_ID
 
 > [!TIP]
 > If you would like to download from multiple projects, you can use a space separated list of project IDs (e.g., `npm run get-project-files 1234 5678 9012`).
-
-
-> [!NOTE]
-> If you are looking to download your drafts, please refer to this [wiki page](https://github.com/alexchantastic/figma-export/wiki/Downloading-draft-files).
 
 ## Start downloads
 
