@@ -1,4 +1,4 @@
-Drafts in Figma are files that are not associated with a project. However, drafts are actually put into an "invisible" project that you can access via Figma's REST API and transitively run figma-export on.
+Drafts in Figma are files that are not associated with a folder. However, drafts are actually put into an "invisible" folder that you can access via Figma's REST API and transitively run figma-export on.
 
 To find the drafts project ID:
 
