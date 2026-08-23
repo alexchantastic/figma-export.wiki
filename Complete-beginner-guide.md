@@ -125,19 +125,19 @@ npm run get-team-files YOUR_TEAM_ID
 > [!TIP]
 > If you would like to download from multiple teams, you can use a space separated list of team IDs (e.g., `npm run get-team-files 1234 5678 9012`).
 
-### By project
+### By folder
 
-To find a project ID, navigate to your team's home, right click the project, and then click Copy link. The last segment of the URL that you copied will contain the project ID: `https://www.figma.com/files/project/1234567890`:
+To find a folder ID, navigate to your team's home, right click the folder, and then click Copy link. The last segment of the URL that you copied will contain the folder ID: `https://www.figma.com/files/project/1234567890` or ``https://www.figma.com/files/folder/1234567890`:
 
 1. Open **Terminal.app**
-2. Run the following command to generate a `files.json` file of the Figma files to download (replace `YOUR_PROJECTID` with your project's ID):
+2. Run the following command to generate a `files.json` file of the Figma files to download (replace `YOUR_FOLDER_ID` with your folder's ID):
 
 ```sh
-npm run get-project-files YOUR_PROJECT_ID
+npm run get-folder-files YOUR_FOLDER_ID
 ```
 
 > [!TIP]
-> If you would like to download from multiple projects, you can use a space separated list of project IDs (e.g., `npm run get-project-files 1234 5678 9012`).
+> If you would like to download from multiple folders, you can use a space separated list of folder IDs (e.g., `npm run get-folder-files 1234 5678 9012`).
 
 ## Start downloads
 
