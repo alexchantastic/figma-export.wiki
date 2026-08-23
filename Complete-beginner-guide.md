@@ -40,7 +40,7 @@ xcode-select --install
 
 ### Generate a Figma access token
 
-Go to [https://www.figma.com/developers/api#access-tokens](https://www.figma.com/developers/api#access-tokens) and follow the instructions on how to generate an access token for your Figma account. Your access token must have access to the **file contents** scope.
+Go to [https://www.figma.com/developers/api#access-tokens](https://www.figma.com/developers/api#access-tokens) and follow the instructions on how to generate an access token for your Figma account. Your access token must have access to the **folders:read** scope.
 
 Keep this access token somewhere safe because we'll need it later.
 
